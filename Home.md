@@ -8,11 +8,11 @@ SOAS Library has decided that Fihrist (and all catalogue) records should be main
 
 Our working copy is maintained on a shared drive at R:\BLMS\MANUSCRIPTS_Discovery\FIHRIST\fihrist-mss
 
-SOAS Library will be editing and adding to the TEI catalogue records in R:\BLMS\MANUSCRIPTS_Discovery\FIHRIST\fihrist-mss\collections\school of oriental and african studies
+SOAS Library will be editing and adding to the TEI catalogue records in R:\BLMS\MANUSCRIPTS_Discovery\FIHRIST\fihrist-mss\collections\school of oriental and african studies. These are the files that are edited as part of the cataloguing process using Oxygen XML Editor.
 
 **Remote repository**
 
-Our remote repository belongs to the soas-library organisation in GitHub at https://github.com/soas-library/fihrist-mss/
+Our remote repository belongs to the soas-library organisation in GitHub at https://github.com/soas-library/fihrist-mss/. This is the repository to which we commit and push completed changes from the working copy.
 
 **Upstream repository**
 
