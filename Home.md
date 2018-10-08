@@ -1,3 +1,5 @@
+## SOAS Library instructions
+
 SOAS Library has decided that Fihrist (and all catalogue) records should be maintained in the first instance by SOAS itself and then committed to the shared catalogue. In the same way, SOAS maintains bibliographic records first in OLE and then submits them to OCLC/WorldCat.
 
 ### Structure
